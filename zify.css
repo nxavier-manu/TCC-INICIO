@@ -1,0 +1,18 @@
+.bg-gradient-zify {
+    background: linear-gradient(135deg, #15803d 0%, #16a34a 100%);
+}
+
+.btn-zify {
+    background: linear-gradient(to right, #15803d, #16a34a);
+    transition: all 0.3s ease;
+}
+
+.btn-zify:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -10px rgba(21, 128, 61, 0.6);
+}
+
+.input-zify:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2);
+}

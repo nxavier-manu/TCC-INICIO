@@ -1,0 +1,14 @@
+        .gradient-bg {
+            background: linear-gradient(135deg, #ffffff 0%, #ffffff 0%);
+        }
+        .input-focus-effect:focus {
+            box-shadow: 0 0 0 3px rgba(0, 128, 0, 0.5);
+        }
+        .shake {
+            animation: shake 0.5s;
+        }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-5px); }
+            40%, 80% { transform: translateX(5px); }
+        }

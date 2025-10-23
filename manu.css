@@ -1,0 +1,30 @@
+        .chart-container {
+            position: relative;
+            height: 200px;
+        }
+        .chart-bar {
+            position: absolute;
+            bottom: 0;
+            width: 30px;
+            background-color: #16a34a;
+            border-radius: 3px 3px 0 0;
+            transition: height 0.5s ease;
+        }
+        .chart-bar:hover {
+            opacity: 0.8;
+        }
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+            }
+            .sidebar a {float: left;}
+            .content {margin-left: 0;}
+        }
+        @media screen and (max-width: 600px) {
+            .sidebar a {
+                text-align: center;
+                float: none;
+            }
+        }
